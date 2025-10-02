@@ -1,4 +1,4 @@
-# terraform-aws-iam-role-policy-attachment [![Latest Release](https://img.shields.io/github/v/release/QIMA-Marketing/terraform-aws-iam-role-policy-attachment.svg)](https://github.com/QIMA-Marketing/terraform-aws-iam-role-policy-attachment/releases/latest)
+# terraform-aws-iam-role-policy-attachment
 
 ## Requirements
 
